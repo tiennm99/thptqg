@@ -1,6 +1,6 @@
 module github.com/tiennm99/thptqg/assembler
 
-go 1.26.6
+go 1.26.12
 
 require modernc.org/sqlite v1.56.0
 
