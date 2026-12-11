@@ -48,5 +48,8 @@
 
   <footer class="mt-12 border-t border-line pt-4 text-center text-sm text-ink-subtle">
     <p>Dữ liệu chỉ mang tính tham khảo.</p>
+    <!-- An off-site link, so there is no route for resolve() to take. -->
+    <!-- eslint-disable-next-line svelte/no-navigation-without-resolve -->
+    <p class="mt-2">Made by <a href="https://miti99.com" target="_blank" rel="noopener noreferrer">miti99</a> with ❤️</p>
   </footer>
 </div>
